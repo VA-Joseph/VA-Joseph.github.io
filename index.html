@@ -20,8 +20,8 @@
   --navy2:#F4EEE4;
   --navy3:#FFFFFF;
   --gold:#9A6A12;
-  --gold2:#B07A18;
-  --gold-dim:#C9A24D;
+  --gold2:#946510;
+  --gold-dim:#8A5E0E;
   --white:#1E2330;
   --muted:#555A68;
   --border:#E6DDCC;
@@ -691,6 +691,14 @@ section{scroll-margin-top:90px}
 :where(section) p{font-size:1.04rem;line-height:1.8}
 .exp-desc{font-size:1rem!important;line-height:1.8!important;max-width:62ch}
 #about p{max-width:64ch}
+.cred-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-top:4.5rem;align-items:start}
+@media (max-width:800px){.cred-grid{grid-template-columns:1fr}}
+.lab-grid>:nth-child(3):last-child{grid-column:1/-1}
+.btn-primary{color:#FFFFFF!important}
+footer svg{fill:var(--white)!important;opacity:0.85}
+footer a:hover svg{fill:var(--gold)!important;opacity:1}
+.nav-links a{white-space:nowrap}
+@media (max-width:1100px){.nav-links a{font-size:0.78rem!important;letter-spacing:0.04em!important}}
 </style>
 </head>
 <body>
@@ -911,7 +919,31 @@ section{scroll-margin-top:90px}
       <div class="exp-badge">Education</div>
     </div>
   </div>
-</section>
+
+    <div class="fade-in cred-grid">
+      <div>
+        <div class="section-tag" style="margin-bottom:1rem">Certifications</div>
+      <ul class="certs-list">
+        <li>AI for Software Engineering <span>PLP Africa · 2025</span></li>
+        <li>Product Management Course <span>BeTechified · 2025</span></li>
+        <li>Certified Virtual Assistant <span>ALX Africa · 2022</span></li>
+        <li>Lean Six Sigma White Belt <span>MF Treinamentos · 2022</span></li>
+        <li>Graduate Entrepreneurship Program <span>UDSM Innovation & Entrepreneurship Centre · 2021</span></li>
+      </ul>
+      </div>
+      <div>
+        <div style="margin-top:0;border:1px solid var(--border2);padding:2rem">
+      <div class="section-tag" style="margin-bottom:1rem">Awards & Recognition</div>
+      <div style="font-size:0.9rem;color:var(--muted);line-height:2.2">
+        🏆 First Winner — Niajiri CV Writing Competition, 2024<br>
+        🏅 Outstanding Presentation — Employability Africa (SC Konsult), 2022<br>
+        💡 Innovator — Arusha Innovation Summit (IBSUC), 2020<br>
+        📋 Best Field Report — Mzumbe University, 2020<br>
+      </div>
+    </div>
+      </div>
+    </div>
+  </section>
 
 
 <section id="services">
@@ -1496,14 +1528,7 @@ section{scroll-margin-top:90px}
     </div>
 
     <div style="margin-top:3rem">
-      <div class="section-tag" style="margin-bottom:1rem">Certifications</div>
-      <ul class="certs-list">
-        <li>AI for Software Engineering <span>PLP Africa · 2025</span></li>
-        <li>Product Management Course <span>BeTechified · 2025</span></li>
-        <li>Certified Virtual Assistant <span>ALX Africa · 2022</span></li>
-        <li>Lean Six Sigma White Belt <span>MF Treinamentos · 2022</span></li>
-        <li>Graduate Entrepreneurship Program <span>UDSM Innovation & Entrepreneurship Centre · 2021</span></li>
-      </ul>
+      
     </div>
   </div>
 
@@ -1526,15 +1551,7 @@ section{scroll-margin-top:90px}
         <div class="stat-lbl">Data Entries</div>
       </div>
     </div>
-    <div style="margin-top:2rem;border:1px solid var(--border2);padding:2rem">
-      <div class="section-tag" style="margin-bottom:1rem">Awards & Recognition</div>
-      <div style="font-size:0.9rem;color:var(--muted);line-height:2.2">
-        🏆 First Winner — Niajiri CV Writing Competition, 2024<br>
-        🏅 Outstanding Presentation — Employability Africa (SC Konsult), 2022<br>
-        💡 Innovator — Arusha Innovation Summit (IBSUC), 2020<br>
-        📋 Best Field Report — Mzumbe University, 2020<br>
-      </div>
-    </div>
+    
   </div>
 </section>
 
