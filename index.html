@@ -683,6 +683,14 @@ section[id] {scroll-margin-top: 72px}
 .back-top.visible{opacity:1;pointer-events:all}
 .back-top:hover{background:var(--gold2)}
 @media (max-width:1200px){nav{padding:1rem 1.5rem!important}.nav-links{gap:0.75rem!important}}
+/* Section rhythm and readability (Dec 2026) */
+.divider{display:none!important}
+section{scroll-margin-top:90px}
+#home,#work,#services,#jemicitlab,#vision-doc,#about{background:var(--navy)!important}
+#experience,#ailab,#vision,#blog,#contact{background:var(--navy2)!important}
+:where(section) p{font-size:1.04rem;line-height:1.8}
+.exp-desc{font-size:1rem!important;line-height:1.8!important;max-width:62ch}
+#about p{max-width:64ch}
 </style>
 </head>
 <body>
@@ -692,10 +700,11 @@ section[id] {scroll-margin-top: 72px}
   <a href="#home" class="nav-brand" style="text-decoration:none">VA Jo<span> / Jemicit</span></a>
   <div class="nav-links">
     <a href="#work">Work</a>
+<a href="#experience">Experience</a>
     <a href="#services">Services</a>
     <a href="#ailab">AI Lab</a>
     <a href="#scoutcreations">Creations</a>
-    <a href="#experience">Experience</a>
+    
     <a href="#jemicitlab">Jemicit Lab</a>
     <a href="#vision">Vision</a>
     <a href="#blog">Blog</a>
@@ -713,10 +722,11 @@ section[id] {scroll-margin-top: 72px}
   <button class="mobile-close" onclick="document.getElementById('mobileMenu').classList.remove('open')">✕</button>
   <a href="#home" onclick="document.getElementById('mobileMenu').classList.remove('open')" style="color:var(--gold)">Home</a>
       <a href="#work" onclick="document.getElementById('mobileMenu').classList.remove('open')">Work</a>
+<a href="#experience" onclick="document.getElementById('mobileMenu').classList.remove('open')">Experience</a>
   <a href="#services" onclick="document.getElementById('mobileMenu').classList.remove('open')">Services</a>
   <a href="#ailab" onclick="document.getElementById('mobileMenu').classList.remove('open')">AI Lab</a>
   <a href="#scoutcreations" onclick="document.getElementById('mobileMenu').classList.remove('open')">Scout Creations</a>
-  <a href="#experience" onclick="document.getElementById('mobileMenu').classList.remove('open')">Experience</a>
+  
   <a href="#jemicitlab" onclick="document.getElementById('mobileMenu').classList.remove('open')">Jemicit Lab</a>
       <a href="#vision" onclick="document.getElementById('mobileMenu').classList.remove('open')">Vision</a>
   <a href="#blog" onclick="document.getElementById('mobileMenu').classList.remove('open')">Blog</a>
@@ -817,6 +827,91 @@ section[id] {scroll-margin-top: 72px}
   </div>
 </section>
 
+
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="fade-in">
+    <div class="section-tag">Career Timeline</div>
+    <h2 class="section-h2">Experience &amp;<br>Education</h2>
+  </div>
+
+ <div class="exp-list">
+    <div class="exp-row fade-in">
+      <div class="exp-date">Aug 2026 – Present</div>
+      <div>
+        <div class="exp-role">Evaluation Officer</div>
+        <div class="exp-org">Educate! Tanzania · Evaluation Team, M&amp;E Department · Arusha, Mwanza &amp; Dar es Salaam</div>
+        <div class="exp-desc">Survey operations for Educate!'s MEWAKA evaluations. Responsible for enumerator training and management, survey management and field survey planning, with support to the Field Survey Officer. Authored the Enumerator Handbook for the VT Baseline. Built and manage the Enumerators Database across the Arusha and Mwanza hubs, along with the selection and allocation sheets, performance trackers and availability forms used to recruit, deploy and track enumerators.</div>
+      </div>
+      <div class="exp-badge">Research &amp; MEAL</div>
+    </div>
+    <div class="exp-row fade-in">
+      <div class="exp-date">Jul – Aug 2026</div>
+      <div>
+        <div class="exp-role">Field Supervisor — MEWAKA VT Baseline Evaluation</div>
+        <div class="exp-org">Educate! · Mwanza &amp; Arusha</div>
+        <div class="exp-desc">Supported the VT Baseline as one of four field supervisors, as part of the interview and onboarding process that led to the Evaluation Officer role. Co-trained 27 enumerators in Mwanza and 18 in Arusha, led data collection for the Arusha hub, and built the forms and spreadsheets that ran fieldwork.</div>
+      </div>
+      <div class="exp-badge">Research &amp; MEAL</div>
+    </div>
+    <div class="exp-row fade-in">
+      <div class="exp-date">Feb – March 2026</div>
+      <div>
+        <div class="exp-role">Quantitative Enumerator — MEWAKA Midline Survey</div>
+        <div class="exp-org">Educate! · Dar es Salaam & Dodoma</div>
+        <div class="exp-desc">Quantitative field surveys in 2 secondary schools in Kondoa, Dodoma — 140 physical questionnaires. SurveyCTO tool testing, quality control, and data entry in Dar es Salaam. Documented 10+ critical form errors. Guided peers on platform version control and data integrity.</div>
+      </div>
+      <div class="exp-badge">Research &amp; MEAL</div>
+    </div>
+    <div class="exp-row fade-in">
+      <div class="exp-date">Jun – Nov 2025</div>
+      <div>
+        <div class="exp-role">Content Manager (Consultant)</div>
+        <div class="exp-org">Shule Direct · Dar es Salaam</div>
+        <div class="exp-desc">Content mapping for Zanzibar's VLE project. SITOS X pilot course development. Founded and facilitated the SD Ideas Hub. Editorial assistance on 2024 Annual Report. Facilitated branding and pitch deck sessions for Ndoto Hub women entrepreneurs.</div>
+      </div>
+      <div class="exp-badge">EdTech</div>
+    </div>
+    <div class="exp-row fade-in">
+      <div class="exp-date">Jun 2024 – Mar 2025</div>
+      <div>
+        <div class="exp-role">Youth Leader & Digital Business Program Facilitator</div>
+        <div class="exp-org">Sheria Kiganjani · Dar es Salaam (in partnership with DOT & Mastercard Foundation)</div>
+        <div class="exp-desc">Mobilized 100+ youth entrepreneurs to participate in the Going Beyond project. Facilitated the Digital Business Program — coaching and mentorship for sustainable business development. Connected participants to ecosystem partners, funding, and sector-specific support.</div>
+      </div>
+      <div class="exp-badge">Youth Empowerment</div>
+    </div>
+    <div class="exp-row fade-in">
+      <div class="exp-date">Oct 2023 – Jan 2024</div>
+      <div>
+        <div class="exp-role">Enumerator / Field Officer</div>
+        <div class="exp-org">National Bureau of Statistics · Arusha & Singida</div>
+        <div class="exp-desc">10,000+ accurate entries. 70+ executive interviews. Trade & NPISH national surveys. Exceeded targets by 30%.</div>
+      </div>
+      <div class="exp-badge">Statistics</div>
+    </div>
+    <div class="exp-row fade-in">
+      <div class="exp-date">Feb – Aug 2023</div>
+      <div>
+        <div class="exp-role">Operations & Digital Platforms Manager</div>
+        <div class="exp-org">Afritrust Holdings Ltd · Arusha</div>
+        <div class="exp-desc">Full digital migration of paper records to structured databases. Two internal knowledge portals. 90% efficiency improvement.</div>
+      </div>
+      <div class="exp-badge">Operations</div>
+    </div>
+    <div class="exp-row fade-in">
+      <div class="exp-date">2017 – 2020</div>
+      <div>
+        <div class="exp-role">BSc Industrial Engineering Management — GPA 3.8</div>
+        <div class="exp-org">Mzumbe University · Morogoro</div>
+        <div class="exp-desc">Systems Thinking, Operations Research, Quality Optimization, Production Planning and Management. Best Field Report Award.
+        <br><a href="https://figshare.com/s/f4dc507a2be63fed4c58" target="_blank" style="color:var(--gold);text-decoration:none; display:inline-block; margin-top: 5px;">Read Research Report →</a></div>
+      </div>
+      <div class="exp-badge">Education</div>
+    </div>
+  </div>
+</section>
 
 
 <section id="services">
@@ -1106,90 +1201,6 @@ section[id] {scroll-margin-top: 72px}
 </section>
 
 <div class="divider"></div>
-
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="fade-in">
-    <div class="section-tag">Career Timeline</div>
-    <h2 class="section-h2">Experience &amp;<br>Education</h2>
-  </div>
-
- <div class="exp-list">
-    <div class="exp-row fade-in">
-      <div class="exp-date">Aug 2026 – Present</div>
-      <div>
-        <div class="exp-role">Evaluation Officer</div>
-        <div class="exp-org">Educate! Tanzania · Evaluation Team, M&amp;E Department · Arusha, Mwanza &amp; Dar es Salaam</div>
-        <div class="exp-desc">Survey operations for Educate!'s MEWAKA evaluations. Responsible for enumerator training and management, survey management and field survey planning, with support to the Field Survey Officer. Built and manage the Enumerators Database across the Arusha and Mwanza hubs, along with the selection and allocation sheets, performance trackers and availability forms used to recruit, deploy and track enumerators.</div>
-      </div>
-      <div class="exp-badge">Research &amp; MEAL</div>
-    </div>
-    <div class="exp-row fade-in">
-      <div class="exp-date">Jul – Aug 2026</div>
-      <div>
-        <div class="exp-role">Field Supervisor — MEWAKA VT Baseline Evaluation</div>
-        <div class="exp-org">Educate! · Mwanza &amp; Arusha</div>
-        <div class="exp-desc">Supported the VT Baseline as one of four field supervisors, as part of the interview and onboarding process that led to the Evaluation Officer role. Co-trained 27 enumerators in Mwanza and 18 in Arusha, led data collection for the Arusha hub, and built the forms and spreadsheets that ran fieldwork.</div>
-      </div>
-      <div class="exp-badge">Research &amp; MEAL</div>
-    </div>
-    <div class="exp-row fade-in">
-      <div class="exp-date">Feb – March 2026</div>
-      <div>
-        <div class="exp-role">Quantitative Enumerator — MEWAKA Midline Survey</div>
-        <div class="exp-org">Educate! · Dar es Salaam & Dodoma</div>
-        <div class="exp-desc">Quantitative field surveys in 2 secondary schools in Kondoa, Dodoma — 140 physical questionnaires. SurveyCTO tool testing, quality control, and data entry in Dar es Salaam. Documented 10+ critical form errors. Guided peers on platform version control and data integrity.</div>
-      </div>
-      <div class="exp-badge">Research &amp; MEAL</div>
-    </div>
-    <div class="exp-row fade-in">
-      <div class="exp-date">Jun – Nov 2025</div>
-      <div>
-        <div class="exp-role">Content Manager (Consultant)</div>
-        <div class="exp-org">Shule Direct · Dar es Salaam</div>
-        <div class="exp-desc">Content mapping for Zanzibar's VLE project. SITOS X pilot course development. Founded and facilitated the SD Ideas Hub. Editorial assistance on 2024 Annual Report. Facilitated branding and pitch deck sessions for Ndoto Hub women entrepreneurs.</div>
-      </div>
-      <div class="exp-badge">EdTech</div>
-    </div>
-    <div class="exp-row fade-in">
-      <div class="exp-date">Jun 2024 – Mar 2025</div>
-      <div>
-        <div class="exp-role">Youth Leader & Digital Business Program Facilitator</div>
-        <div class="exp-org">Sheria Kiganjani · Dar es Salaam (in partnership with DOT & Mastercard Foundation)</div>
-        <div class="exp-desc">Mobilized 100+ youth entrepreneurs to participate in the Going Beyond project. Facilitated the Digital Business Program — coaching and mentorship for sustainable business development. Connected participants to ecosystem partners, funding, and sector-specific support.</div>
-      </div>
-      <div class="exp-badge">Youth Empowerment</div>
-    </div>
-    <div class="exp-row fade-in">
-      <div class="exp-date">Oct 2023 – Jan 2024</div>
-      <div>
-        <div class="exp-role">Enumerator / Field Officer</div>
-        <div class="exp-org">National Bureau of Statistics · Arusha & Singida</div>
-        <div class="exp-desc">10,000+ accurate entries. 70+ executive interviews. Trade & NPISH national surveys. Exceeded targets by 30%.</div>
-      </div>
-      <div class="exp-badge">Statistics</div>
-    </div>
-    <div class="exp-row fade-in">
-      <div class="exp-date">Feb – Aug 2023</div>
-      <div>
-        <div class="exp-role">Operations & Digital Platforms Manager</div>
-        <div class="exp-org">Afritrust Holdings Ltd · Arusha</div>
-        <div class="exp-desc">Full digital migration of paper records to structured databases. Two internal knowledge portals. 90% efficiency improvement.</div>
-      </div>
-      <div class="exp-badge">Operations</div>
-    </div>
-    <div class="exp-row fade-in">
-      <div class="exp-date">2017 – 2020</div>
-      <div>
-        <div class="exp-role">BSc Industrial Engineering Management — GPA 3.8</div>
-        <div class="exp-org">Mzumbe University · Morogoro</div>
-        <div class="exp-desc">Systems Thinking, Operations Research, Quality Optimization, Production Planning and Management. Best Field Report Award.
-        <br><a href="https://figshare.com/s/f4dc507a2be63fed4c58" target="_blank" style="color:var(--gold);text-decoration:none; display:inline-block; margin-top: 5px;">Read Research Report →</a></div>
-      </div>
-      <div class="exp-badge">Education</div>
-    </div>
-  </div>
-</section>
 
 <!-- Jemicit Lab -->
 <section id="jemicitlab" style="padding:7rem 4rem">
